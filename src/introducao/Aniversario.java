@@ -1,4 +1,4 @@
-package src.introducao;
+package introducao;
 
 public class Aniversario{
 public static void main(String [] args){

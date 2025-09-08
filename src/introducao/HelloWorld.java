@@ -1,4 +1,4 @@
-package src.introducao;
+package introducao;
 
 public class HelloWorld {
     public static void main(String[] args){
